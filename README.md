@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hello World! I'm Vijay More 🚀  
 
-<!--
-**VJ12More/VJ12More** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎯 What I'm Up To
 
-Here are some ideas to get you started:
+### 🔧 Currently Working On
+- 🌍 Open Source Contributions in various ML projects  
+- 🌱 Learning React, Node.js, and Spring Boot  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 🤝 Looking for Collaboration
+- Open Source Projects  
+- ML / Full-stack Development  
+
+### 📫 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/vijay-more-/)  
+- [Email](mailto:vijaybmore9604@email.com)
