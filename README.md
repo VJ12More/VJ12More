@@ -1,16 +1,24 @@
-# 👋 Hello World! I'm Vijay More 🚀  
+# 👋 Hello World! I'm **Vijay More** 🚀  
 
-## 🎯 What I'm Up To
+## 🎯 What I'm Up To  
 
-### 🔧 Currently Working On
-- 🌍 Open Source Contributions in various ML projects  
-- 🌱 Learning React, Node.js, and Spring Boot  
+### 🔧 Currently Working On  
+- 🌍 Contributing to **Open Source Machine Learning** projects and improving real-world models.  
+- 🌱 Deepening my skills in **React, Node.js, and Spring Boot** to strengthen my full-stack development expertise.  
+- 💡 Exploring **LangChain** and **AI-driven applications**, focusing on integrating LLMs with backend systems.  
 
+### 🤝 Looking to Collaborate On  
+- 🔹 **Open Source Projects** related to AI, Web, or Automation.  
+- 🔹 **Full-Stack or ML-Based Applications** combining Python, React, and RESTful APIs.  
+- 🔹 Projects involving **data-driven decision making**, **FinTech AI**, or **intelligent assistants**.  
 
-### 🤝 Looking for Collaboration
-- Open Source Projects  
-- ML / Full-stack Development  
+### 💬 Let's Talk About  
+- Machine Learning | Full Stack Development | Open Source | Databases | APIs  
 
-### 📫 Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/vijay-more-/)  
-- [Email](mailto:vijaybmore9604@email.com)
+### 📫 Connect With Me  
+- 💼 [**LinkedIn**](https://www.linkedin.com/in/vijay-more-/) – Let’s connect professionally and share ideas.  
+- ✉️ [**Email**](mailto:vijaybmore9604@email.com) – Reach out for collaborations, opportunities, or tech discussions.  
+
+---
+
+⭐ **“Code. Learn. Build. Repeat.”**
