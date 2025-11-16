@@ -55,26 +55,6 @@
 
 ---
 
-# 📊 **GitHub Stats**
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vijaymore03&show_icons=true&theme=radical" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaymore03&layout=compact&theme=radical" />
-</p>
-
----
-
-# 🔥 **GitHub Streak Stats**
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vijaymore03&theme=radical&hide_border=false" />
-</p>
-
----
-
-# 🌈 **Cool Animated SVGs**
-
-### 📈 Contribution Graph Snake Animation
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
 </p>
